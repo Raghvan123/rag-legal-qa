@@ -3,8 +3,8 @@ Retrieval-Augmented Generation over Indian public-law documents,
 with systematic evaluation of chunking, embedding and retrieval choices.
 
 ## Status
-- [x] Day 1: Data collection and cleaning
-- [ ] Day 2: Baseline RAG pipeline
+- [✔️] Day 1: Data collection and cleaning
+- [✔️] Day 2: Baseline RAG pipeline
 - [ ] Day 3: Evaluation set
 - [ ] Day 4: Experiments
 - [ ] Day 5: Improvement and error analysis
@@ -24,3 +24,7 @@ footers and page numbers removed; page numbers kept for source citation.
 ## Data Notes
 - Fixed a cleaning bug where line-break hyphen removal turned "sub-section" into "subsection".
 - Known limitations: tables (e.g. IT Act First Schedule) are flattened; footnotes stay inline.
+
+## LLM
+Groq-hosted `openai/gpt-oss-120b` (OpenAI-compatible API), temperature 0.
+The API key is read from environment variables and is never stored in the repo.
