@@ -6,3 +6,4 @@ data/index/
 data/index_test/
 data/cache/
 .env 
+data/index_*/
