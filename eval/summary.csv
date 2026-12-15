@@ -6,3 +6,8 @@ s600_bge,data/index_s600_bge,BAAI/bge-small-en-v1.5,FALSE,35,0.6,0.829,0.943,0.9
 s150_minilm,data/index_s150_minilm,sentence-transformers/all-MiniLM-L6-v2,FALSE,35,0.629,0.914,1,1,0.857,0.782
 s300_minilm,data/index_s300_minilm,sentence-transformers/all-MiniLM-L6-v2,FALSE,35,0.543,0.8,0.886,0.943,0.771,0.688
 s600_minilm,data/index_s600_minilm,sentence-transformers/all-MiniLM-L6-v2,FALSE,35,0.514,0.771,0.829,0.914,0.714,0.663
+baseline_rerank,data/index,BAAI/bge-small-en-v1.5+rerank[cross-encoder/ms-marco-MiniLM-L-6-v2],False,35,0.771,0.971,1.0,1.0,0.857,0.853
+s150_minilm_rerank,data/index_s150_minilm,sentence-transformers/all-MiniLM-L6-v2+rerank[cross-encoder/ms-marco-MiniLM-L-6-v2],False,35,0.829,0.971,1.0,1.0,0.886,0.898
+s600_bge_rerank,data/index_s600_bge,BAAI/bge-small-en-v1.5+rerank[cross-encoder/ms-marco-MiniLM-L-6-v2],False,35,0.771,0.971,1.0,1.0,0.943,0.863
+baseline_rerank10,data/index,BAAI/bge-small-en-v1.5+rerank[cross-encoder/ms-marco-MiniLM-L-6-v2],False,35,0.771,0.971,0.971,0.971,0.886,0.852
+baseline_rerank30,data/index,BAAI/bge-small-en-v1.5+rerank[cross-encoder/ms-marco-MiniLM-L-6-v2],False,35,0.771,0.971,0.971,1.0,0.857,0.852

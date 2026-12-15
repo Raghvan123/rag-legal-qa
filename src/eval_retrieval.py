@@ -14,6 +14,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from rag import Retriever
+from rerank import DEFAULT_MODEL, RerankRetriever
 
 QUESTIONS = Path("eval/questions.csv")
 
@@ -98,10 +99,15 @@ if __name__ == "__main__":
     ap.add_argument("--index", default="data/index")
     ap.add_argument("--tag", default="baseline")
     ap.add_argument("--dedupe", action="store_true")
+    ap.add_argument("--rerank", action="store_true", help="re-order candidates with a cross-encoder")
+    ap.add_argument("--candidates", type=int, default=20, help="how many candidates to re-rank")
+    ap.add_argument("--reranker", default=DEFAULT_MODEL)
     a = ap.parse_args()
 
     rows = list(csv.DictReader(open(QUESTIONS, encoding="utf-8-sig")))
     r = Retriever(a.index)
+    if a.rerank:
+        r = RerankRetriever(r, a.reranker, a.candidates)
     details = evaluate(r, rows, dedupe=a.dedupe)
     summary = summarise(details)
 

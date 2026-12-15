@@ -1,0 +1,41 @@
+﻿id,type,act,gold,first_rank,all_rank,top_score,top3
+Q01,simple,consumer_protection_2019,consumer_protection_2019:69,1,1,6.388,consumer_protection_2019:69 | consumer_protection_2019:38 | consumer_protection_2019:37
+Q02,simple,rti_2005,rti_2005:7,3,3,1.995,rti_2005:5 | rti_2005:11 | rti_2005:7
+Q03,simple,rti_2005,rti_2005:19,1,1,4.85,rti_2005:19 | rti_2005:11 | rti_2005:19
+Q04,simple,consumer_protection_2019,consumer_protection_2019:34,1,1,5.259,consumer_protection_2019:34 | consumer_protection_2019:47 | consumer_protection_2019:39
+Q05,simple,consumer_protection_2019,consumer_protection_2019:72,1,1,7.249,consumer_protection_2019:72 | consumer_protection_2019:88 | consumer_protection_2019:41
+Q06,simple,rti_2005,rti_2005:20,1,1,-0.218,rti_2005:20 | it_act_2000:44 | it_act_2000:69
+Q07,unanswerable,none,,,,-1.567,
+Q08,unanswerable,none,,,,-8.494,
+Q09,simple,it_act_2000,it_act_2000:4,1,1,5.975,it_act_2000:4 | it_act_2000:90 | it_act_2000:7
+Q10,simple,it_act_2000,it_act_2000:66C,1,1,7.067,it_act_2000:66C | it_act_2000:74 | it_act_2000:66
+Q11,simple,it_act_2000,it_act_2000:66D,1,1,7.3,it_act_2000:66D | it_act_2000:66B | it_act_2000:66C
+Q12,simple,it_act_2000,it_act_2000:66E,1,1,7.017,it_act_2000:66E | it_act_2000:72 | it_act_2000:66C
+Q13,simple,it_act_2000,it_act_2000:79,3,3,-9.752,it_act_2000:69B | consumer_protection_2019:65 | it_act_2000:79
+Q14,simple,it_act_2000,it_act_2000:67A,1,1,8.154,it_act_2000:67A | it_act_2000:67B | it_act_2000:67B
+Q15,simple,it_act_2000,it_act_2000:66,1,1,5.551,it_act_2000:66 | it_act_2000:66B | it_act_2000:66C
+Q16,simple,it_act_2000,it_act_2000:66F,1,1,6.039,it_act_2000:66F | it_act_2000:65 | it_act_2000:66D
+Q17,simple,it_act_2000,it_act_2000:65,1,1,6.797,it_act_2000:65 | it_act_2000:66B | it_act_2000:43
+Q18,simple,consumer_protection_2019,consumer_protection_2019:35,3,3,-0.607,consumer_protection_2019:17 | consumer_protection_2019:38 | consumer_protection_2019:35
+Q19,simple,consumer_protection_2019,consumer_protection_2019:41,1,1,6.994,consumer_protection_2019:41 | consumer_protection_2019:51 | consumer_protection_2019:73
+Q20,simple,consumer_protection_2019,consumer_protection_2019:47,1,1,3.348,consumer_protection_2019:47 | consumer_protection_2019:47 | consumer_protection_2019:38
+Q21,simple,consumer_protection_2019,consumer_protection_2019:39,1,1,2.472,consumer_protection_2019:39 | consumer_protection_2019:81 | consumer_protection_2019:39
+Q22,simple,consumer_protection_2019,consumer_protection_2019:36,3,3,5.959,consumer_protection_2019:69 | consumer_protection_2019:38 | consumer_protection_2019:36
+Q23,simple,consumer_protection_2019,consumer_protection_2019:90,1,1,5.056,consumer_protection_2019:90 | consumer_protection_2019:91 | consumer_protection_2019:90
+Q24,simple,rti_2005,rti_2005:6,1,1,-0.896,rti_2005:6 | rti_2005:7 | rti_2005:20
+Q25,simple,rti_2005,rti_2005:6,2,2,-4.708,rti_2005:7 | rti_2005:6 | rti_2005:7
+Q26,simple,rti_2005,rti_2005:8,1,1,2.641,rti_2005:8 | rti_2005:10 | rti_2005:8
+Q27,simple,rti_2005,rti_2005:24,2,2,-6.586,rti_2005:31 | rti_2005:24 | rti_2005:7
+Q28,multi,rti_2005,rti_2005:7;rti_2005:19,1,8,-0.894,rti_2005:19 | rti_2005:11 | consumer_protection_2019:24
+Q29,multi,rti_2005,rti_2005:20;rti_2005:19,1,4,2.437,rti_2005:20 | rti_2005:20 | rti_2005:18
+Q30,multi,rti_2005,rti_2005:12;rti_2005:14,1,9,5.497,rti_2005:14 | rti_2005:17 | rti_2005:16
+Q31,multi,consumer_protection_2019,consumer_protection_2019:47;consumer_protection_2019:51,3,6,0.745,consumer_protection_2019:24 | consumer_protection_2019:41 | consumer_protection_2019:47
+Q32,multi,consumer_protection_2019,consumer_protection_2019:36;consumer_protection_2019:38,1,6,5.082,consumer_protection_2019:38 | consumer_protection_2019:69 | consumer_protection_2019:38
+Q33,multi,consumer_protection_2019,consumer_protection_2019:84;consumer_protection_2019:87,1,3,3.762,consumer_protection_2019:84 | consumer_protection_2019:86 | consumer_protection_2019:87
+Q34,multi,it_act_2000,it_act_2000:3;it_act_2000:4,1,3,5.9,it_act_2000:4 | it_act_2000:5 | it_act_2000:3
+Q35,multi,it_act_2000,it_act_2000:43;it_act_2000:66,1,2,3.788,it_act_2000:43 | it_act_2000:66 | it_act_2000:43
+Q36,multi,it_act_2000,it_act_2000:67;it_act_2000:67A,1,2,5.151,it_act_2000:67A | it_act_2000:67 | it_act_2000:67B
+Q37,multi,consumer_protection_2019,consumer_protection_2019:38;it_act_2000:79,5,,-3.565,consumer_protection_2019:65 | consumer_protection_2019:21 | consumer_protection_2019:94
+Q38,unanswerable,none,,,,-8.943,
+Q39,unanswerable,none,,,,3.596,
+Q40,unanswerable,none,,,,-10.388,
