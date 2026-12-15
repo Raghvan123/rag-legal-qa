@@ -50,3 +50,11 @@ the top k results.
 Notes: with 35 questions, one question is about 3 percentage points. The lead of the best
 configuration over the baseline comes from three questions (Q02, Q25, Q37). Picking the best of
 six configurations on the same questions makes it look slightly better than it really is.
+
+### Why MiniLM degrades with chunk size
+MiniLM-L6 reads at most 256 tokens; bge-small reads 512. At 300 words, 42% of MiniLM's chunks
+exceed its limit (average 129 tokens ignored), against 2% for bge. At 150 words only 5% of
+MiniLM chunks exceed it. MiniLM's score falls as chunks grow (any@5: 1.00 → 0.89 → 0.83),
+consistent with its truncation, while bge, which has room for longer chunks, improves
+(0.86 → 0.91 → 0.94). Chunk size also changes section boundaries, so truncation is a likely
+but not proven explanation.
