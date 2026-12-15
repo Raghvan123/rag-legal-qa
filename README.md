@@ -5,8 +5,8 @@ with systematic evaluation of chunking, embedding and retrieval choices.
 ## Status
 - [✔️] Day 1: Data collection and cleaning
 - [✔️] Day 2: Baseline RAG pipeline
-- [ ] Day 3: Evaluation set
-- [ ] Day 4: Experiments
+- [✔️] Day 3: Evaluation set
+- [✔️] Day 4: Experiments
 - [ ] Day 5: Improvement and error analysis
 - [ ] Day 6: Demo app
 - [ ] Day 7: Report
@@ -28,3 +28,25 @@ footers and page numbers removed; page numbers kept for source citation.
 ## LLM
 Groq-hosted `openai/gpt-oss-120b` (OpenAI-compatible API), temperature 0.
 The API key is read from environment variables and is never stored in the repo.
+
+## Evaluation
+40 questions (25 simple, 10 multi-part, 5 unanswerable) written from the three Acts, each with
+the correct answer, section and page (`eval/questions.csv`). Answers were drafted with AI
+assistance from the Acts' text and then reviewed against the source by the author;
+numbers in every answer are also checked automatically against the cited section.
+
+Retrieval is scored on the 35 answerable questions: any@k = at least one correct section in
+the top k results.
+
+| Chunk size | Embedding model | any@1 | any@5 | any@10 | MRR |
+|---|---|---|---|---|---|
+| 150 words | MiniLM-L6 | 0.63 | 1.00 | 1.00 | 0.78 |
+| 600 words | bge-small | 0.60 | 0.94 | 0.97 | 0.74 |
+| 300 words (baseline) | bge-small | 0.60 | 0.91 | 0.97 | 0.73 |
+| 300 words | MiniLM-L6 | 0.54 | 0.89 | 0.94 | 0.69 |
+| 150 words | bge-small | 0.57 | 0.86 | 1.00 | 0.71 |
+| 600 words | MiniLM-L6 | 0.51 | 0.83 | 0.91 | 0.66 |
+
+Notes: with 35 questions, one question is about 3 percentage points. The lead of the best
+configuration over the baseline comes from three questions (Q02, Q25, Q37). Picking the best of
+six configurations on the same questions makes it look slightly better than it really is.
