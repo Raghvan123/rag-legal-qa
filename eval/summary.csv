@@ -1,8 +1,8 @@
 ﻿tag,index,model,dedupe,n,any@1,any@3,any@5,any@10,all@5,mrr
-baseline,data/index,BAAI/bge-small-en-v1.5,False,35,0.6,0.829,0.914,0.971,0.829,0.726
-baseline_dedupe,data/index,BAAI/bge-small-en-v1.5,True,35,0.6,0.829,0.914,0.971,0.829,0.728
-s150_bge,data/index_s150_bge,BAAI/bge-small-en-v1.5,False,35,0.571,0.829,0.857,1.0,0.771,0.71
-s600_bge,data/index_s600_bge,BAAI/bge-small-en-v1.5,False,35,0.6,0.829,0.943,0.971,0.857,0.737
-s150_minilm,data/index_s150_minilm,sentence-transformers/all-MiniLM-L6-v2,False,35,0.629,0.914,1.0,1.0,0.857,0.782
-s300_minilm,data/index_s300_minilm,sentence-transformers/all-MiniLM-L6-v2,False,35,0.543,0.8,0.886,0.943,0.771,0.688
-s600_minilm,data/index_s600_minilm,sentence-transformers/all-MiniLM-L6-v2,False,35,0.514,0.771,0.829,0.914,0.714,0.663
+baseline,data/index,BAAI/bge-small-en-v1.5,FALSE,35,0.6,0.829,0.914,0.971,0.829,0.726
+baseline_dedupe,data/index,BAAI/bge-small-en-v1.5,TRUE,35,0.6,0.829,0.914,0.971,0.829,0.728
+s150_bge,data/index_s150_bge,BAAI/bge-small-en-v1.5,FALSE,35,0.571,0.829,0.857,1,0.771,0.71
+s600_bge,data/index_s600_bge,BAAI/bge-small-en-v1.5,FALSE,35,0.6,0.829,0.943,0.971,0.857,0.737
+s150_minilm,data/index_s150_minilm,sentence-transformers/all-MiniLM-L6-v2,FALSE,35,0.629,0.914,1,1,0.857,0.782
+s300_minilm,data/index_s300_minilm,sentence-transformers/all-MiniLM-L6-v2,FALSE,35,0.543,0.8,0.886,0.943,0.771,0.688
+s600_minilm,data/index_s600_minilm,sentence-transformers/all-MiniLM-L6-v2,FALSE,35,0.514,0.771,0.829,0.914,0.714,0.663
