@@ -58,3 +58,18 @@ MiniLM chunks exceed it. MiniLM's score falls as chunks grow (any@5: 1.00 → 0.
 consistent with its truncation, while bge, which has room for longer chunks, improves
 (0.86 → 0.91 → 0.94). Chunk size also changes section boundaries, so truncation is a likely
 but not proven explanation.
+
+## Demo
+Run the app with `streamlit run src/app.py`. It needs the LLM environment variables
+(provider, URL, model and API key), or you can tick "Show sources only" to see retrieval
+without the language model.
+
+![Answer with its source passage](docs/demo1.png)
+*A correct answer with the source section and page. It omits the exception in s.69(2)
+(late complaints can be accepted for sufficient cause), which is visible in the source.*
+
+![Refusal for a question the Acts do not cover](docs/demo2.png)
+*A question outside the three Acts is refused instead of answered.*
+
+![A known weak case](docs/demo3.png)
+*Multi-part questions are the weakest case; here the search missed a needed section.*
