@@ -1,0 +1,77 @@
+﻿id,type,question,reference_answer,system_answer,gold_sections,all_gold_retrieved,cites_gold_section,score,comment
+Q28,multi,"If my RTI request is rejected, how long did the officer have to decide, and how many days do I have to make the first appeal?",The officer must decide within 30 days (48 hours if it concerns life or liberty); the first appeal to a senior officer must be made within 30 days of the decision or the expiry of the deadline,"The Central or State Public Information Officer must give a decision (either provide the information or reject the request) **within 30 days** of receiving the request [RTI Act, Section 7(1)].  
+
+If the request is rejected (or no decision is given within that period), you may file the **first appeal within 30 days** of the expiry of the 30‑day period or of receiving the decision [RTI Act, Section 19(1)].",rti_2005:7;rti_2005:19,True,True,correct,
+Q29,multi,"If an officer delays giving information without good reason, what daily penalty applies, and what else can the Information Commission order?","Penalty of Rs 250 per day up to Rs 25,000; the Commission can also require steps to ensure compliance, compensation for the complainant, and other measures","The Act provides that when a Central or State Public Information Officer unreasonably delays furnishing the information, the Commission may levy a penalty of **₹ 250 for each day of delay**, subject to a maximum total of **₹ 25,000** [RTI 2005, Section 20].
+
+In addition to imposing this daily penalty, the Central or State Information Commission may **order the public authority to take any steps necessary to secure compliance with the Act**. Such orders include, for example, directing the authority to:
+
+* provide the requested information in the form sought,  
+* appoint a Public Information Officer where none exists,  
+* publish specified information or categories of information,  
+* amend its record‑keeping, management or destruction practices,  
+* enhance training on the right to information,  
+* supply an annual compliance report,  
+* compensate the complainant for any loss, and  
+* impose any of the penalties provided under the Act.  
+
+These powers are set out in **Section 19(8)** of the RTI Act 2005.",rti_2005:20;rti_2005:19,True,True,correct,
+Q30,multi,"Who recommends the appointment of the Chief Information Commissioner, and how can the Commissioner be removed?","A committee of the Prime Minister, the Leader of Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the PM recommends; the President removes only for proved misbehaviour or incapacity after a Supreme Court inquiry, or on the other grounds in section 14(3)","The appointment of the Chief Information Commissioner is recommended by a three‑member committee consisting of  
+
+* the Prime Minister (who chairs the committee),  
+* the Leader of Opposition in the Lok Sabha, and  
+* a Union Cabinet Minister nominated by the Prime Minister.  
+
+[Right to Information Act, Section 12(3)]
+
+The Chief Information Commissioner can be removed only by an order of the President.  
+* Under sub‑section (1) the President may remove the Commissioner on the ground of proved misbehaviour or incapacity after the President refers the matter to the Supreme Court, which, after an inquiry, reports that removal is warranted.  
+* Additionally, under sub‑section (3) the President may remove the Commissioner by order if the Commissioner is adjudged an insolvent; has been convicted of an offence involving moral turpitude; engages in any paid employment outside the duties of the office; is unfit to continue because of infirmity of mind or body; or has acquired a financial or other interest likely to prejudice his functions.  
+
+[Right to Information Act, Section 14]",rti_2005:12;rti_2005:14,True,True,correct,
+Q31,multi,"My consumer claim is worth Rs 5 crore. Which commission hears it, and where can I appeal its order?","The State Commission hears it (above Rs 1 crore up to Rs 10 crore); appeal lies to the National Commission within 30 days, with 50 per cent of any amount ordered paid deposited","The complaint for a value of **Rs 5 crore** falls within the jurisdiction of the **State Commission** (the amount is more than ₹1 crore but does not exceed ₹10 crore)【consumer_protection_2019 | Section 47: Jurisdiction of State Commission】.  
+
+If you are dissatisfied with the order of the State Commission, you may **appeal to the National Commission**【consumer_protection_2019 | Section 58: Jurisdiction of National Commission】.",consumer_protection_2019:47;consumer_protection_2019:51,False,False,partial,State and National Commission correct; cites s.58 instead of s.51; omits 30-day appeal deadline and 50% deposit; s.51 not retrieved
+Q32,multi,"How long does a District Commission have to admit a complaint, and how long does the other party then get to give its version?","Admissibility ordinarily within 21 days; the copy goes to the opposite party within 21 days of admission, who has 30 days to respond, extendable by up to 15 days","The District Commission must decide whether to admit a complaint **within 21 days** of the complaint’s filing [Consumer Protection Act 2019, Section 36(2)].  
+
+Once the complaint is admitted, the Commission must send a copy to the opposite party and direct that party to submit its version **within 30 days**, which may be extended by **up to an additional 15 days** (i.e., a maximum of 45 days) if the Commission so permits [Consumer Protection Act 2019, Section 38(2)(a)].",consumer_protection_2019:36;consumer_protection_2019:38,True,True,correct,
+Q33,multi,"If a manufacturer was not negligent, can it still be sued for a defective product, and when can a seller not be sued?","A manufacturer is liable even if it was not negligent in making the express warranty; no action lies against a product seller if the product was misused, altered or modified when the harm occurred","Yes. Under **Section 84(2)** of the Consumer Protection Act 2019, a product manufacturer is liable in a product‑liability action **even if he proves that he was not negligent or fraudulent** in making the express warranty of the product【consumer_protection_2019, Section 84】.  
+
+A product seller, however, is **exempt from liability** when **the product was mis‑used, altered, or modified at the time of the harm**. This exception is set out in **Section 87(1)**【consumer_protection_2019, Section 87】.",consumer_protection_2019:84;consumer_protection_2019:87,True,True,correct,
+Q34,multi,"How can an electronic record be authenticated, and does it have legal recognition as a written document?",A subscriber authenticates it by affixing a digital signature (asymmetric crypto system and hash function); it satisfies a writing requirement if it is in electronic form and accessible for later reference,"An electronic record can be authenticated in two ways under the Act:
+
+* **By a digital signature** – any subscriber may authenticate the record by affixing his digital signature, which is created using an asymmetric cryptosystem and a hash function that transforms the original record into a new electronic record [IT Act 2000, Section 3(1)‑(2)].
+
+* **By any reliable electronic signature or authentication technique** – a subscriber may also authenticate a record using an electronic signature that meets the reliability criteria laid down in the Second Schedule (e.g., the signature creation data is linked only to the signatory, is under the signatory’s control, and any post‑affixing alteration is detectable) [IT Act 2000, Section 3A(1)‑(2)].
+
+Regarding legal recognition, the Act expressly treats an electronic record as satisfying the “writing” requirement of any law that mandates information to be in writing, typewritten or printed form, provided the record is (a) rendered or made available in electronic form and (b) accessible for subsequent reference [IT Act 2000, Section 4]. Thus, an authenticated electronic record enjoys the same legal status as a traditional written document.",it_act_2000:3;it_act_2000:4,True,True,correct,
+Q35,multi,"If someone damages my computer system without permission, what compensation applies and what criminal punishment if they acted fraudulently?","Section 43: liable to pay damages by way of compensation to the person affected; section 66: imprisonment up to three years, or a fine up to Rs 5 lakh, or both","- **Compensation:** The offender is liable to pay damages by way of compensation to the person affected. [IT Act 2000, Section 43]
+
+- **Criminal punishment (if the act was fraudulent):** A person who fraudulently commits any act listed in Section 43 (such as damaging a computer system) is punishable with imprisonment for a term that may extend to **three years**, or a fine that may extend to **₹5 lakh**, or both. [IT Act 2000, Section 66]",it_act_2000:43;it_act_2000:66,True,True,correct,
+Q36,multi,How do the punishments for publishing obscene material and for sexually explicit material compare for first and repeat offences?,"Obscene material (s.67): first up to 3 years and Rs 5 lakh, repeat up to 5 years and Rs 10 lakh; sexually explicit material (s.67A): first up to 5 years and Rs 10 lakh, repeat up to 7 years and Rs 10 lakh","**First conviction**
+
+* **Obscene material (Section 67)** – Imprisonment may be for a term up to **three years** and a fine may be imposed up to **₹5 lakh**.  
+* **Sexually explicit material (Section 67A)** – Imprisonment may be for a term up to **five years** and a fine may be imposed up to **₹10 lakh**.  
+
+**Repeat (second or subsequent) conviction**
+
+* **Obscene material (Section 67)** – Imprisonment may be for a term up to **five years** and a fine may be imposed up to **₹10 lakh**.  
+* **Sexually explicit material (Section 67A)** – Imprisonment may be for a term up to **seven years** and a fine may be imposed up to **₹10 lakh**.  
+
+**Comparison**
+
+- For a first offence, the penalty for sexually explicit material is higher (up to 5 years / ₹10 lakh) than that for obscene material (up to 3 years / ₹5 lakh).  
+- For repeat offences, the imprisonment term is also higher for sexually explicit material (up to 7 years) compared with obscene material (up to 5 years), while the maximum fine is the same (₹10 lakh) for both.  
+
+**Sources**  
+- Section 67, “Punishment for publishing or transmitting obscene material in electronic form” – first conviction: up to 3 years, fine up to ₹5 lakh; repeat conviction: up to 5 years, fine up to ₹10 lakh.  
+- Section 67A, “Punishment for publishing or transmitting material containing sexually explicit act … in electronic form” – first conviction: up to 5 years, fine up to ₹10 lakh; repeat conviction: up to 7 years, fine up to ₹10 lakh.  
+
+[Citations: IT Act 2000, Section 67; IT Act 2000, Section 67A]",it_act_2000:67;it_act_2000:67A,True,True,correct,
+Q37,multi,"Can an e-commerce platform be ordered to give information in a consumer case, and is it generally liable for what third-party sellers post?","A District Commission can order an electronic service provider to provide information, documents or records (CPA); an intermediary is generally not liable for third-party content it hosts, subject to conditions (IT Act)","Yes. Under the Consumer Protection (Amendment) Act 2019 an e‑commerce platform can be compelled to furnish information in a consumer dispute. Section 65(2) requires that a notice under the Act may be served on an electronic‑service provider at the address it displays on its platform, and the provider must designate a nodal officer to receive and process such notices【consumer_protection_2019, Section 65】.  
+
+As to liability for the material posted by third‑party sellers, the Information Technology Act 2000 provides the general rule. Section 79(1)‑(2) exempts an intermediary (such as an e‑commerce marketplace) from liability for third‑party information **provided** that it (a) merely offers access to the communication system, (b) does not initiate the transmission, select the receiver, or modify the content, and (c) observes due‑diligence and any guidelines issued by the Government【it_act_2000, Section 79】.  
+
+If the platform has actual knowledge of unlawful or misleading content (or is notified by the Government) and fails to expeditiously remove or disable it, the exemption does not apply and the platform can be held liable — Section 79(3)【it_act_2000, Section 79】.  
+
+Thus, an e‑commerce platform can be ordered to provide information in a consumer case, and it is generally not liable for third‑party sellers’ postings unless it breaches the due‑diligence requirements or retains unlawful content after notice.",consumer_protection_2019:38;it_act_2000:79,False,False,partial,conclusions correct; first part rests on s.65 (service of notice) instead of s.38(4); invented 'Consumer Protection (Amendment) Act 2019' title; s.38 not retrieved

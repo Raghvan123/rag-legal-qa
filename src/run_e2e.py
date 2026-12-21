@@ -36,9 +36,12 @@ if __name__ == "__main__":
     ap.add_argument("--reranker", default=DEFAULT_MODEL)
     ap.add_argument("--tag", default="final")
     ap.add_argument("--sleep", type=float, default=1.0)
+    ap.add_argument("--types", nargs="*", default=None, help="only these question types, e.g. multi")
     a = ap.parse_args()
 
     rows = list(csv.DictReader(open("eval/questions.csv", encoding="utf-8-sig")))
+    if a.types:
+        rows = [r for r in rows if r["type"] in a.types]
     retr = Retriever(a.index)
     if a.rerank:
         retr = RerankRetriever(retr, a.reranker, a.candidates)
